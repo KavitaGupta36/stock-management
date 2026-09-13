@@ -1,0 +1,6 @@
+/* Styles reset and container layout for App.jsx */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
